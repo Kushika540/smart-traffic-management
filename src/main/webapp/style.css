@@ -1,0 +1,27 @@
+:root { --bg:#f4f6f9; --card:#fff; --text:#1d2433; --muted:#6b7385; --line:#e3e7ee; --accent:#1f6feb; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: "Segoe UI", system-ui, sans-serif; background:var(--bg); color:var(--text); font-size:14px; }
+body.center { display:flex; min-height:100vh; align-items:center; justify-content:center; padding:16px; }
+header { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; padding:14px 20px; background:#14213d; color:#fff; }
+header a { color:#9ec5ff; }
+main { padding:20px; max-width:1300px; margin:auto; }
+h1 { margin:0 0 4px; } h2 { font-size:16px; margin:24px 0 8px; }
+.muted { color:var(--muted); } header .muted { color:#b8c2d6; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+.login { width:100%; max-width:340px; display:flex; flex-direction:column; gap:12px; }
+.login label { display:flex; flex-direction:column; gap:4px; font-weight:600; }
+input { padding:9px; border:1px solid var(--line); border-radius:6px; font-size:14px; }
+button { padding:10px; border:0; border-radius:6px; background:var(--accent); color:#fff; font-weight:600; cursor:pointer; }
+.error { color:#c62828; margin:0; }
+.kpis { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px,1fr)); gap:12px; }
+.kpis .card span { display:block; font-size:26px; font-weight:700; }
+.scroll { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); }
+th, td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:left; white-space:nowrap; }
+th { background:#eef1f6; font-size:12px; text-transform:uppercase; color:var(--muted); }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:16px; } .two td { white-space:normal; }
+@media (max-width:900px) { .two { grid-template-columns:1fr; } }
+.lvl { padding:2px 8px; border-radius:10px; color:#fff; font-weight:600; font-size:12px; }
+.lvl.GREEN { background:#2ea043; } .lvl.YELLOW { background:#d6b400; } .lvl.ORANGE { background:#e67814; } .lvl.RED { background:#c82828; }
+.tag { font-size:11px; padding:1px 6px; border-radius:8px; background:#e3e7ee; }
+.tag.ONLINE { background:#d4f4dc; } .tag.OFFLINE { background:#fbd5d5; } .tag.DEGRADED { background:#fff0c2; }

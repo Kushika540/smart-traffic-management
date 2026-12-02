@@ -1,0 +1,7 @@
+target/
+logs/
+edge_buffer/
+backups/
+.idea/
+*.iml
+config.properties
